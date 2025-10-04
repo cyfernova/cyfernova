@@ -1,2 +1,2 @@
-##  Open For Freelance Work 👋
+##  Open to Work 👋
 
